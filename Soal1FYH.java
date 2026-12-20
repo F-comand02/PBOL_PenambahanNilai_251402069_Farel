@@ -2,7 +2,7 @@
 import java.util.Scanner;
 
 // Kelas ini menjadi pintu masuk program kasir.
-public class Soal1 {
+public class Soal1FYH {
 
     // Perhitungan warung dibuat terpisah supaya bagian utamanya tetap rapi.
     private static final class WarungKopi {

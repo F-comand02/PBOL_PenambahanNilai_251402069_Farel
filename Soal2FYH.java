@@ -1,5 +1,5 @@
 // Program ini mengolah hasil kuis milik Andi.
-public class Soal2 {
+public class Soal2FYH {
 
     // Data dan cara menghitung nilainya disimpan dalam kelas khusus.
     private static final class NilaiKuis {

@@ -1,5 +1,5 @@
 // Program ini menghitung biaya parkir untuk motor di kampus.
-public class Soal3 {
+public class Soal3FYH {
 
     // Aturan tarif dipisahkan agar mudah dibaca dan dirawat.
     private static final class TarifParkir {
