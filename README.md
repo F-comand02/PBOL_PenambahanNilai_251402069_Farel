@@ -8,9 +8,9 @@ kelas yang rapi dan mudah dipahami.
 
 | File | Deskripsi |
 | --- | --- |
-| `Soal1.java` | Menghitung total belanja warung kopi, diskon 10%, dan total pembayaran |
-| `Soal2.java` | Menghitung rata-rata, nilai tertinggi, nilai terendah, dan status kuis |
-| `Soal3.java` | Menghitung biaya parkir motor beserta total pendapatan |
+| `Soal1FYH.java` | Menghitung total belanja warung kopi, diskon 10%, dan total pembayaran |
+| `Soal2FYH.java` | Menghitung rata-rata, nilai tertinggi, nilai terendah, dan status kuis |
+| `Soal3FYH.java` | Menghitung biaya parkir motor beserta total pendapatan |
 
 ## Detail Soal
 
@@ -54,15 +54,15 @@ Program menampilkan:
 Masuk ke folder repository, lalu compile semua file Java:
 
 ```powershell
-javac Soal1.java Soal2.java Soal3.java
+javac Soal1FYH.java Soal2FYH.java Soal3FYH.java
 ```
 
 Jalankan program yang diinginkan:
 
 ```powershell
-java Soal1
-java Soal2
-java Soal3
+java Soal1FYH
+java Soal2FYH
+java Soal3FYH
 ```
 
 Untuk `Soal1`, masukkan jumlah kopi dan teh sesuai petunjuk di terminal.
@@ -71,9 +71,9 @@ Untuk `Soal1`, masukkan jumlah kopi dan teh sesuai petunjuk di terminal.
 
 ```text
 TUGASPBOLNIHBOS/
-├── Soal1.java
-├── Soal2.java
-├── Soal3.java
+├── Soal1FYH.java
+├── Soal2FYH.java
+├── Soal3FYH.java
 └── README.md
 ```
 
