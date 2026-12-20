@@ -54,23 +54,28 @@ Program menampilkan:
 Masuk ke folder repository, lalu compile semua file Java:
 
 ```powershell
-javac Soal1FYH.java Soal2FYH.java Soal3FYH.java
+New-Item -ItemType Directory -Force bin
+javac -d bin Soal1FYH.java Soal2FYH.java Soal3FYH.java
 ```
 
 Jalankan program yang diinginkan:
 
 ```powershell
-java Soal1FYH
-java Soal2FYH
-java Soal3FYH
+java -cp bin Soal1FYH
+java -cp bin Soal2FYH
+java -cp bin Soal3FYH
 ```
 
-Untuk `Soal1`, masukkan jumlah kopi dan teh sesuai petunjuk di terminal.
+Untuk `Soal1FYH`, masukkan jumlah kopi dan teh sesuai petunjuk di terminal.
+
+Hasil kompilasi disimpan di folder `bin/`. Folder tersebut sudah ditambahkan
+ke `.gitignore`, sehingga file `.class` tidak akan dikirim ke GitHub.
 
 ## Struktur Folder
 
 ```text
 TUGASPBOLNIHBOS/
+├── bin/
 ├── Soal1FYH.java
 ├── Soal2FYH.java
 ├── Soal3FYH.java
